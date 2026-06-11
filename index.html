@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Nosso Álbum ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Nosso Albúm</h1>
+        <p>Toque nas fotos para relembrar</p>
+    </header>
+
+    <div class="photo-grid">
+        <div class="photo-item" onclick="openLightbox('caminho-da-sua-foto-1.jpg', 'Lembra da primeira foto que vc tirou no meu celular ?')">
+            <img src="fotos/primeira.jpg" alt="Momento 1">
+        </div>
+        
+        <div class="photo-item" onclick="openLightbox('caminho-da-sua-foto-2.jpg', 'Aqui foi quando eu descobri que estava realmente apaixonado por você')">
+            <img src="fotos/apaixonado.jpg" alt="Momento 2">
+        </div>
+
+        <div class="photo-item" onclick="openLightbox('caminho-da-sua-foto-3.jpg', 'Nosso primeiro selinho, lembro até hoje do sorriso bobo que voltei pra casa kkkk')">
+            <img src="fotos/nosso_beijo.jpg" alt="Momento 3">
+        </div>
+
+        <div class="photo-item" onclick="openLightbox('caminho-da-sua-foto-4.jpg', 'Estar ao seu lado sempre me deixou leve')">
+            <img src="fotos/paixao.jpg" alt="Momento 4">
+        </div>
+
+        <div class="photo-item" onclick="openLightbox('caminho-da-sua-foto-5.jpg', 'Eu amo essa foto, mesmo você não deixando eu postar kkkkk')">
+            <img src="fotos/afoto.jpg" alt="Momento 5">
+        </div>
+
+        <div class="photo-item" onclick="openLightbox('caminho-da-sua-foto-6.jpg', 'Quando eu basicamente te apresentei pra minha familia né ?')">
+            <img src="fotos/aniversario.jpg" alt="Momento 6">
+        </div>
+
+        <div class="photo-item" onclick="openLightbox('caminho-da-sua-foto-7.jpg', 'Nosso primeiro natal juntos, senti que realizei um sonho')">
+            <img src="fotos/natal.jpg" alt="Momento 7">
+        </div>
+
+        <div class="photo-item" onclick="openLightbox('caminho-da-sua-foto-8.jpg', 'Nós dois na igreja bem lindos')">
+            <img src="fotos/igreja.jpg" alt="Momento 8">
+        </div>
+
+        <div class="photo-item" onclick="openLightbox('caminho-da-sua-foto-9.jpg', 'Nosso pré show no aniversario da sua vó kkkkk')">
+            <img src="fotos/foto-juntinhos.jpg" alt="Momento 9">
+        </div>
+
+        <div class="photo-item" onclick="openLightbox('caminho-da-sua-foto-10.jpg', 'Até nos momentos mais dificil da minha vida você estava lá obrigado meu amor')">
+            <img src="fotos/internado.jpg" alt="Momento 10">
+        </div>
+
+        <div class="photo-item" onclick="openLightbox('caminho-da-sua-foto-11.jpg', 'Depois de muito lutar, finalmente estavamos juntos descansando')">
+            <img src="fotos/natalp.jpg" alt="Momento 11">
+        </div>
+
+        <div class="photo-item" onclick="openLightbox('caminho-da-sua-foto-12.jpg', 'Obrigado por sempre estar comigo amor, saiba que eu sempre passaria por tudo que eu passei para estar ao seu lado')">
+            <img src="fotos/ano-novo.jpg" alt="Momento 12">
+        </div>
+
+        <div class="photo-item" onclick="openLightbox('caminho-da-sua-foto-13.jpg', 'Obrigado pelas brincadeiras bobas que sempre fazemos')">
+            <img src="fotos/ano-novotwo.jpg" alt="Momento 13">
+        </div>
+
+        <div class="photo-item" onclick="openLightbox('caminho-da-foto-14.jpg', 'Você é a pessoa mais amorosa e gentil que eu conheço gatinha')">
+            <img src="fotos/amorosa.jpg" alt="Momento 14">
+        </div>
+
+        <div class="photo-item" onclick="openLightbox('caminho-da-sua-foto-15.jpg', 'Nosso primeiro rolê com a sua familia depois de tudo')">
+            <img src="fotos/rolezin.jpg" alt="Momento 15">
+        </div>
+
+        <div class="photo-item" onclick="openLightbox('caminho-da-sua-foto-16.jpg', 'Nosso primeiro jantar só nos dois depois de um tempão namorando kkkk')">
+            <img src="fotos/jantar.jpg" alt="Momento 16">
+        </div>
+
+        <div class="photo-item" onclick="openLightbox('caminho-da-sua-foto-17.jpg', 'Nós dois juntos combinandinho pra igreja kkkkkk')">
+            <img src="fotos/nos.jpg" alt="Momento 17">
+        </div>
+
+        <div class="photo-item" onclick="openLightbox('caminho-da-sua-foto-18.jpg', 'Obrigado por tudo amor, você é a mulher mais incrível que eu conheço')">
+            <img src="fotos/voce.jpg" alt="Momento 18">
+        </div>
+
+    </div>
+
+    <div class="letter-section">
+        <button class="btn-letter" id="toggleLetterBtn" onclick="toggleLetter()">
+            Ler uma mensagem especial 💌
+        </button>
+        
+        <div class="letter-content" id="letterText">
+            <p>Oi, minha gatinha,</p>
+            <p>Eu queria fazer algo diferente pra esse Dia dos Namorados. Olhar pra essas fotos me faz lembrar do quão sortudo eu sou por ter você do meu lado em cada um desses momentos.</p>
+            <p>Você é a minha melhor companhia, minha parceira de perrengues e a pessoa que me faz querer ser melhor todos os dias. Esse álbum é só um pedacinho da nossa história, porque a melhor parte ainda estamos escrevendo.</p>
+            <p>Obrigado por me fazer sorrir nos momentos mais dificeis, por aceitar desafios dificeis e por aceitar ser namorado desse doido e eu esotu chorando escrevendo isso kkk</p>
+            <p>Espero que tenha gostado da surpresa amor. Te amo demais!</p>
+            <p>Com todo amor,<br>Seu melhor amigo</p>
+        </div>
+    </div>
+
+    <div class="lightbox" id="lightbox">
+        <span class="close-btn" onclick="closeLightbox()">&times;</span>
+        <img id="lightbox-img" src="" alt="Imagem ampliada">
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
